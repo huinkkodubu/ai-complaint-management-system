@@ -1,0 +1,9 @@
+streamlit
+SQLAlchemy
+psycopg2-binary
+openai
+python-dotenv
+sentence-transformers
+scikit-learn
+pandas
+altair
